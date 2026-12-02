@@ -17,9 +17,7 @@ The goal of __Retail_Fashion_Cleaning__ is to prepare the data for analysis by r
 
 ### Data Structure:
 
-
-<img width="736" height="778" alt="image" src="https://github.com/user-attachments/assets/7778f390-71e9-4f4d-9d8b-e8f4257a0158" />
-
+<img width="679" height="709" alt="image" src="https://github.com/user-attachments/assets/aaad044a-116a-41a8-a53c-8d909cf1a810" />
 
 
 <h2 align="center">Data Profiling</h2>
