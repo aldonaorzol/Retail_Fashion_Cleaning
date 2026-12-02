@@ -606,7 +606,7 @@ Why not a simpler approach? Casting the column directly would raise an error on 
 
 ### Recommendations for future data collection
 
-<img width="833" height="611" alt="image" src="https://github.com/user-attachments/assets/b56fdaa7-0300-4fb4-852a-2eed7e5c0736" />
+<img width="820" height="676" alt="image" src="https://github.com/user-attachments/assets/e8657de9-3349-48e7-8ed9-7cbf51433b58" />
 
 ### Take-Home messages
 
