@@ -17,17 +17,9 @@ The goal of __Retail_Fashion_Cleaning__ is to prepare the data for analysis by r
 
 ### Data Structure:
 
-<img width="700" height="205" alt="image" src="https://github.com/user-attachments/assets/31a1bb37-654e-41f6-bdbc-e1d95ef343ed" />
 
+<img width="736" height="778" alt="image" src="https://github.com/user-attachments/assets/7778f390-71e9-4f4d-9d8b-e8f4257a0158" />
 
-### Variable types:
-__Identifiers:__ order_id, customer_id, product_id;
-
-__Categorical:__ country, status, category, sub_category, warehouse_country;
-
-__Numeric:__ quantity, unit_price, discount_pct, base_price, stock_quantity;
-
-__Temporal:__ order_date, launch_date, last_stock_update;
 
 
 <h2 align="center">Data Profiling</h2>
