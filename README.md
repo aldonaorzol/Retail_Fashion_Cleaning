@@ -47,10 +47,6 @@ The per-column check of sales_orders (260,780 records) confirms that the record 
 -discount_pct: __31,322 NULLs about 12.0% of rows__
 -order_date: __629 NULLs about 0.24% of rows__
 
-I also noticed formats __dd.mm.yyyy, yyyy.mm, yyyy.mm.dd__, non-existent dates like __2024-13-40__, and __not_a_date values__ in the order_date column. 
-
-<img width="319" height="68" alt="image" src="https://github.com/user-attachments/assets/756b6f26-d81d-4fa0-affb-77a8b5820ecc" />
-
 ```
 SELECT
     COUNT(*)                                                             AS all_records,
@@ -59,6 +55,10 @@ SELECT
           / COUNT(*), 2)                                                 AS not_a_date_pct
 FROM sales_orders;
 ```
+
+<img width="319" height="68" alt="image" src="https://github.com/user-attachments/assets/756b6f26-d81d-4fa0-affb-77a8b5820ecc" />
+
+I also noticed formats __dd.mm.yyyy, yyyy.mm, yyyy.mm.dd__, non-existent dates like __2024-13-40__, and __not_a_date values__ in the order_date column. 
 
 <img width="611" height="654" alt="image" src="https://github.com/user-attachments/assets/d2ce39c6-c81a-4903-ba12-fa0ee6e20265" />
 
