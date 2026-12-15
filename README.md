@@ -1,9 +1,5 @@
  <h1 align="center">Retail_Fashion_Cleaning</h1>
 
-### Data analysis:
-This notebook covers the first phase of __the Retail_Fashion project__: data cleaning and preparation. The analysis itself continues in the second part, available at the link: https://github.com/aldonaorzol/Retail_Fashion_Analysis
-
-
 ### Tools: 
 PostgreSQL, Microsoft Excel,  Copilot, Claude
 
